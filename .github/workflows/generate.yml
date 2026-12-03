@@ -4,7 +4,7 @@ env:
 
 on:
   schedule:
-    - cron: '10 22 * * *'
+    - cron: '21 21 * * *'
   workflow_dispatch:
   #push:
   #  branches: [master]
