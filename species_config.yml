@@ -57,7 +57,7 @@
   min_count: 1
 
 "Tundra Swan":
-  local_name: Bewick's Swan
+  local_name: "Bewick's Swan"
   rarity: high
   
 "Ruddy Shelduck":
