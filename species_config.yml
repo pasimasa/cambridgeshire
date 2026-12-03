@@ -52,6 +52,10 @@
 "Whooper Swan":
   min_count: 1
 
+"Tundra Swan":
+  local_name: "Bewick's Swan"
+  rarity: high
+  
 "Ruddy Shelduck":
   rarity: high
 
@@ -367,7 +371,7 @@
   min_count: {jan: 200, feb: 150, mar: 150, apr: 200, may: 200, jun: 200, jul: 150, aug: 150, sep: 175, oct: 200, nov: 250, dec: 250}
 
 "Great Black-backed Gull":
-  min_count: {jan: 20, feb: 10, mar: 10, apr: 15, may: 15, jun: 15, jul: 15, aug: 20, sep: 25, oct: 25, nov: 25, dec: 25}
+  min_count: 1
 
 "Glaucous Gull":
   rarity: high
