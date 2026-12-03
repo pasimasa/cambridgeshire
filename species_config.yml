@@ -56,6 +56,10 @@
 "Whooper Swan":
   min_count: 1
 
+"Tundra Swan":
+  local_name: Bewick's Swan
+  rarity: rare
+  
 "Ruddy Shelduck":
   rarity: medium
 
