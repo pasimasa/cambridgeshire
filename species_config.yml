@@ -58,7 +58,7 @@
 
 "Tundra Swan":
   local_name: Bewick's Swan
-  rarity: rare
+  rarity: high
   
 "Ruddy Shelduck":
   rarity: medium
@@ -123,7 +123,7 @@
   rarity: high
 
 "Velvet Scoter":
-  rarity: rare
+  rarity: high
 
 "Common Scoter":
   rarity: medium
@@ -135,7 +135,7 @@
   rarity: high
 
 "Long-tailed Duck":
-  rarity: rare
+  rarity: high
 
 "Common Goldeneye":
   local_name: Goldeneye
