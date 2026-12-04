@@ -71,7 +71,7 @@
   min_count: 1
 
 "Garganey":
-  rarity: high
+  rarity: medium
 
 "Northern Shoveler":
   local_name: Shoveler
@@ -91,18 +91,16 @@
 
 "Northern Pintail":
   local_name: Pintail
-  rarity: medium
 
 "Green-winged Teal":
   local_name: Teal
   min_count: {jan: 40, feb: 30, mar: 25, apr: 25, may: 25, jun: 25, jul: 20, aug: 25, sep: 75, oct: 75, nov: 50, dec: 50}
 
 "Red-crested Pochard":
-  rarity: high
+  rarity: medium
 
 "Common Pochard":
   local_name: Pochard
-  rarity: medium
 
 "Tufted Duck":
   min_count: {jan: 15, feb: 15, mar: 15, apr: 15, may: 15, jun: 15, jul: 10, aug: 10, sep: 10, oct: 15, nov: 10, dec: 15}
@@ -111,21 +109,24 @@
   local_name: Scaup
   rarity: medium
 
+"Ring-necked Duck":
+  rarity: high
+  
 "King Eider":
   rarity: high
 
 "Common Eider":
   local_name: Eider
-  min_count: {jan: 250, feb: 200, mar: 200, apr: 200, may: 200, jun: 250, jul: 250, aug: 250, sep: 250, oct: 250, nov: 250, dec: 250}
+  rarity: rare
 
 "Surf Scoter":
   rarity: high
 
 "Velvet Scoter":
-  min_count: {jan: 10, feb: 10, mar: 25, apr: 50, may: 50, jun: 75, jul: 75, aug: 100, sep: 100, oct: 50, nov: 25, dec: 25}
+  rarity: high
 
 "Common Scoter":
-  min_count: {jan: 10, feb: 10, mar: 15, apr: 15, may: 10, jun: 20, jul: 20, aug: 20, sep: 10, oct: 10, nov: 20, dec: 20}
+  rarity: medium
 
 "White-winged Scoter":
   rarity: high
@@ -134,21 +135,21 @@
   rarity: high
 
 "Long-tailed Duck":
-  min_count: {jan: 10, feb: 10, mar: 10, apr: 1, may: 1, jun: 1, jul: 1, aug: 1, sep: 1, oct: 1, nov: 10, dec: 10}
+  rarity: high
 
 "Common Goldeneye":
   local_name: Goldeneye
   min_count: {jan: 20, feb: 15, mar: 10, apr: 5, may: 1, jun: 1, jul: 1, aug: 1, sep: 1, oct: 1, nov: 10, dec: 20}
 
 "Smew":
-  rarity: high
+  rarity: medium
 
 "Common Merganser":
   local_name: Goosander
-  min_count: {jan: 15, feb: 10, mar: 10, apr: 10, may: 10, jun: 20, jul: 40, aug: 50, sep: 25, oct: 20, nov: 20, dec: 20}
+  rarity: medium
 
 "Red-breasted Merganser":
-  min_count: {jan: 20, feb: 15, mar: 10, apr: 10, may: 10, jun: 5, jul: 10, aug: 10, sep: 10, oct: 20, nov: 25, dec: 20}
+  rarity: medium
 
 "Willow Ptarmigan":
   local_name: Red Grouse
