@@ -30,14 +30,14 @@
   rarity: high
 
 "Pink-footed Goose":
-  min_count: {jan: 200, feb: 200, mar: 150, apr: 100, may: 1, jun: 1, jul: 1, aug: 1, sep: 1, oct: 300, nov: 300, dec: 200}
+  rarity: medium
 
 "Brant":
   local_name: Brent Goose
   rarity: medium
 
 "Barnacle Goose":
-  rarity: medium
+  min_count: 1
 
 "Canada Goose":
   min_count: {jan: 50, feb: 50, mar: 40, apr: 50, may: 50, jun: 50, jul: 50, aug: 75, sep: 100, oct: 100, nov: 75, dec: 50}
