@@ -23,6 +23,10 @@
 
 "Greater White-fronted Goose":
   local_name: White-fronted Goose
+  rarity: medium
+
+"Taiga Bean-Goose":
+  local_name: Taiga Bean Goose
   rarity: high
 
 "Tundra Bean-Goose":
@@ -57,14 +61,14 @@
   rarity: high
   
 "Ruddy Shelduck":
-  rarity: high
+  rarity: medium
 
 "Common Shelduck":
   local_name: Shelduck
   min_count: {jan: 10, feb: 10, mar: 10, apr: 15, may: 25, jun: 25, jul: 10, aug: 10, sep: 10, oct: 15, nov: 10, dec: 10}
 
 "Mandarin Duck":
-  rarity: medium
+  min_count: 1
 
 "Garganey":
   rarity: high
