@@ -157,7 +157,7 @@
 
 "Gray Partridge":
   local_name: Grey Partridge
-  min_count: {jan: 1, feb: 1, mar: 2, apr: 2, may: 3, jun: 3, jul: 2, aug: 2, sep: 1, oct: 1, nov: 1, dec: 1}
+  rarity: medium
 
 "Ring-necked Pheasant":
   local_name: Pheasant
@@ -165,7 +165,7 @@
 
 "Common Quail":
   local_name: Quail
-  rarity: high
+  rarity: medium
 
 "Rock Pigeon":
   local_name: Feral Pigeon
@@ -184,7 +184,7 @@
 
 "European Turtle-Dove":
   local_name: Turtle Dove
-  rarity: high
+  rarity: medium
 
 "Common Cuckoo":
   local_name: Cuckoo
@@ -202,8 +202,14 @@
   rarity: high
 
 "Water Rail":
-  rarity: medium
+  min_count: 1
 
+"Corncrake":
+  rarity: high
+
+"Spotted Crake":
+  rarity: high
+  
 "Eurasian Moorhen":
   local_name: Moorhen
   min_count: {jan: 12, feb: 10, mar: 10, apr: 10, may: 10, jun: 10, jul: 10, aug: 10, sep: 12, oct: 12, nov: 12, dec: 12}
@@ -218,7 +224,7 @@
 
 "Common Crane":
   local_name: Crane
-  rarity: high
+  rarity: medium
 
 "Eurasian Oystercatcher":
   local_name: Oystercatcher
