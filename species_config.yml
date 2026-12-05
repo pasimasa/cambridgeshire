@@ -220,24 +220,34 @@
 
 "Pied Avocet":
   local_name: Avocet
-  rarity: high
+  min_count: 1
 
 "Common Crane":
   local_name: Crane
   rarity: medium
 
+"Eurasian Stone-curlew":
+  local_name: Stone Curlew
+  rarity: medium
+  
 "Eurasian Oystercatcher":
   local_name: Oystercatcher
   min_count: {jan: 150, feb: 150, mar: 200, apr: 150, may: 200, jun: 200, jul: 150, aug: 200, sep: 250, oct: 250, nov: 200, dec: 200}
 
+"Black-winged Stilt":
+  rarity: high
+  
 "Black-bellied Plover":
   local_name: Grey Plover
-  min_count: {jan: 10, feb: 10, mar: 10, apr: 10, may: 5, jun: 1, jul: 1, aug: 1, sep: 1, oct: 3, nov: 10, dec: 10}
+  rarity: medium
 
 "European Golden-Plover":
   local_name: Golden Plover
   min_count: {jan: 1, feb: 1, mar: 1, apr: 1, may: 5, jun: 1, jul: 1, aug: 1, sep: 1, oct: 10, nov: 20, dec: 10}
 
+"American Golden-Plover":
+  rarity: high
+  
 "Common Ringed Plover":
   local_name: Ringed Plover
   min_count: {jan: 15, feb: 15, mar: 20, apr: 15, may: 15, jun: 15, jul: 10, aug: 25, sep: 25, oct: 20, nov: 20, dec: 20}
@@ -246,9 +256,15 @@
   local_name: Lapwing
   min_count: {jan: 50, feb: 50, mar: 50, apr: 50, may: 50, jun: 50, jul: 50, aug: 75, sep: 100, oct: 100, nov: 100, dec: 100}
 
+"Dotterel":
+  rarity: high
+  
 "Eurasian Curlew":
   local_name: Curlew
-  min_count: {jan: 50, feb: 50, mar: 50, apr: 50, may: 50, jun: 50, jul: 50, aug: 50, sep: 75, oct: 75, nov: 50, dec: 50}
+  rarity: medium
+
+"Whimbrel":
+  rarity: medium
 
 "Bar-tailed Godwit":
   min_count: {jan: 50, feb: 50, mar: 40, apr: 40, may: 25, jun: 25, jul: 25, aug: 25, sep: 100, oct: 100, nov: 50, dec: 50}
@@ -419,17 +435,17 @@
 
 "Horned Grebe":
   local_name: Slavonian Grebe
-  min_count: {jan: 3, feb: 2, mar: 1, apr: 1, may: 1, jun: 1, jul: 1, aug: 1, sep: 1, oct: 1, nov: 3, dec: 3}
-
+  rarity: high
+  
 "Red-necked Grebe":
-  rarity: medium
+  rarity: high
 
 "Great Crested Grebe":
   min_count: {jan: 3, feb: 3, mar: 3, apr: 3, may: 1, jun: 1, jul: 1, aug: 1, sep: 2, oct: 3, nov: 3, dec: 3}
 
 "Eared Grebe":
   local_name: Black-necked Grebe
-  rarity: high
+  rarity: medium
 
 "Red-throated Loon":
   local_name: Red-throated Diver
