@@ -748,7 +748,7 @@
   
 "Common Reed Warbler":
   local_name: Reed Warbler
-  rarity: high
+  min_count: 1
 
 "Common Grasshopper Warbler":
   local_name: Grasshopper Warbler
@@ -801,10 +801,10 @@
   min_count: {jan: 1, feb: 1, mar: 1, apr: 5, may: 10, jun: 10, jul: 10, aug: 5, sep: 1, oct: 1, nov: 1, dec: 1}
 
 "Garden Warbler":
-  rarity: medium
+  min_count: 1
 
 "Lesser Whitethroat":
-  rarity: medium
+  min_count: 1
 
 "Barred Warbler":
   rarity: high
@@ -812,7 +812,13 @@
 "Icterine Warbler":
   rarity: high
 
+"Marsh Warbler":
+  rarity: high
+
 "Cetti's Warbler":
+  min_count: 1
+
+"Dartford Warbler":
   rarity: high
 
 "Greater Whitethroat":
@@ -824,7 +830,7 @@
 
 "Common Firecrest":
   local_name: Firecrest
-  rarity: high
+  rarity: medium
 
 "Eurasian Nuthatch":
   local_name: Nuthatch
@@ -840,7 +846,7 @@
 
 "White-throated Dipper":
   local_name: Dipper
-  min_count: 2
+  rarity: high
 
 "European Starling":
   local_name: Starling
@@ -876,7 +882,7 @@
   rarity: medium
 
 "Black Redstart":
-  rarity: high
+  rarity: medium
 
 "Whinchat":
   rarity: medium
@@ -888,9 +894,19 @@
 "Red-breasted Flycatcher":
   rarity: high
 
+"Spotted Flycatcher":
+  rarity: medium
+
 "European Pied Flycatcher":
   local_name: Pied Flycatcher
   rarity: medium
+
+"Common Nightingale":
+  local_name: Nightingale
+  rarity: medium
+
+"Bluethroat":
+  rarity: high
 
 "European Stonechat":
   local_name: Stonechat
@@ -912,7 +928,7 @@
 
 "Eurasian Tree Sparrow":
   local_name: Tree Sparrow
-  min_count: 10
+  rarity: medium
 
 "Gray Wagtail":
   local_name: Grey Wagtail
@@ -924,7 +940,7 @@
 
 "Western Yellow Wagtail":
   local_name: Yellow Wagtail
-  rarity: medium
+  min_count: 1
 
 "Meadow Pipit":
   min_count: {jan: 20, feb: 15, mar: 15, apr: 25, may: 25, jun: 20, jul: 20, aug: 20, sep: 30, oct: 30, nov: 20, dec: 20}
@@ -933,10 +949,13 @@
   rarity: medium
 
 "Water Pipit":
+  rarity: medium
+
+"Richard's Pipit":
   rarity: high
 
 "Rock Pipit":
-  min_count: {jan: 3, feb: 3, mar: 3, apr: 4, may: 3, jun: 3, jul: 3, aug: 3, sep: 3, oct: 5, nov: 5, dec: 3}
+  rarity: medium
 
 "Common Chaffinch":
   local_name: Chaffinch
@@ -946,7 +965,10 @@
   rarity: medium
 
 "Hawfinch":
-  rarity: high
+  rarity: medium
+
+"Common Rosefinch":
+  rarity: rare
 
 "Eurasian Bullfinch":
   local_name: Bullfinch
@@ -960,12 +982,15 @@
   local_name: Linnet
   min_count: {jan: 20, feb: 20, mar: 20, apr: 30, may: 20, jun: 20, jul: 20, aug: 20, sep: 25, oct: 25, nov: 50, dec: 50}
 
+"Twite":
+  rarity: high
+
 "Redpoll":
   min_count: {jan: 10, feb: 5, mar: 5, apr: 5, may: 10, jun: 5, jul: 2, aug: 2, sep: 5, oct: 10, nov: 15, dec: 15}
 
 "Red Crossbill":
   local_name: Common Crossbill
-  min_count: {jan: 1, feb: 1, mar: 1, apr: 3, may: 1, jun: 1, jul: 1, aug: 1, sep: 1, oct: 1, nov: 1, dec: 1}
+  rarity: medium
 
 "European Goldfinch":
   local_name: Goldfinch
@@ -975,13 +1000,22 @@
   local_name: Siskin
   min_count: {jan: 20, feb: 15, mar: 15, apr: 15, may: 15, jun: 15, jul: 15, aug: 15, sep: 35, oct: 25, nov: 25, dec: 20}
 
+"Serin":
+  rarity: high
+
 "Snow Bunting":
-  rarity: medium
+  rarity: high
 
 "Yellowhammer":
   min_count: {jan: 10, feb: 10, mar: 10, apr: 10, may: 10, jun: 10, jul: 5, aug: 10, sep: 10, oct: 15, nov: 10, dec: 10}
 
 "Corn Bunting":
+  min_count: 1
+
+"Cirl Bunting":
+  rarity: high
+
+"Little Bunting":
   rarity: high
 
 "Reed Bunting":
