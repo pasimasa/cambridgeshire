@@ -360,7 +360,7 @@
 
 "Parasitic Jaeger":
   local_name: Arctic Skua
-  rarity: medium
+  rarity: high
 
 "Pomarine Jaeger":
   local_name: Pomarine Skua
@@ -371,12 +371,13 @@
 
 "Atlantic Puffin":
   local_name: Puffin
+  rarity: high
 
 "Black Guillemot":
   rarity: high
 
 "Razorbill":
-  min_count: {jan: 1, feb: 1, mar: 10, apr: 50, may: 50, jun: 50, jul: 50, aug: 50, sep: 50, oct: 50, nov: 20, dec: 20}
+  rarity: high
 
 "Dovekie":
   local_name: Little Auk
@@ -384,11 +385,11 @@
 
 "Common Murre":
   local_name: Guillemot
-  min_count: {jan: 1, feb: 1, mar: 5, apr: 10, may: 10, jun: 10, jul: 10, aug: 10, sep: 10, oct: 10, nov: 5, dec: 5}
+  rarity: high
 
 "Black-legged Kittiwake":
   local_name: Kittiwake
-  min_count: {jan: 1, feb: 1, mar: 1, apr: 20, may: 75, jun: 75, jul: 30, aug: 10, sep: 1, oct: 1, nov: 1, dec: 1}
+  rarity: medium
 
 "Black-headed Gull":
   min_count: {jan: 250, feb: 200, mar: 200, apr: 200, may: 200, jun: 200, jul: 200, aug: 250, sep: 250, oct: 250, nov: 250, dec: 250}
@@ -405,8 +406,14 @@
 "Sabine's Gull":
   rarity: high
 
-"Caspian Gull":
+"Bonaparte's Gull":
   rarity: high
+
+"Little Gull":
+  rarity: medium
+
+"Caspian Gull":
+  rarity: medium
 
 "European Herring Gull":
   local_name: Herring Gull
@@ -422,17 +429,26 @@
   min_count: {jan: 1, feb: 2, mar: 25, apr: 75, may: 50, jun: 75, jul: 50, aug: 50, sep: 50, oct: 25, nov: 5, dec: 2}
 
 "Yellow-legged Gull":
-  rarity: high
+  rarity: medium
 
 "Iceland Gull":
   rarity: high
 
-"Black Tern":
+"Kumlien's Gull":
   rarity: high
+
+"Black Tern":
+  rarity: medium
 
 "Common Tern":
   min_count: {jan: 1, feb: 1, mar: 1, apr: 1, may: 5, jun: 5, jul: 10, aug: 10, sep: 1, oct: 1, nov: 1, dec: 1}
 
+"Arctic Tern":
+  rarity: medium
+
+"White-winged Black Tern":
+  rarity: high
+  
 "Roseate Tern":
   rarity: high
 
@@ -440,7 +456,7 @@
   rarity: medium
 
 "Sandwich Tern":
-  min_count: {jan: 1, feb: 1, mar: 1, apr: 10, may: 25, jun: 20, jul: 20, aug: 15, sep: 5, oct: 1, nov: 1, dec: 1}
+  rarity: medium
 
 "Bridled Tern":
   rarity: high
@@ -464,11 +480,11 @@
 
 "Red-throated Loon":
   local_name: Red-throated Diver
-  min_count: {jan: 5, feb: 3, mar: 3, apr: 3, may: 1, jun: 1, jul: 1, aug: 1, sep: 3, oct: 5, nov: 5, dec: 5}
+  rarity: high
 
 "Arctic Loon":
   local_name: Black-throated Diver
-  rarity: medium
+  rarity: high
 
 "Common Loon":
   local_name: Great Northern Diver
@@ -480,20 +496,26 @@
 
 "Northern Fulmar":
   local_name: Fulmar
-  min_count: {jan: 1, feb: 2, mar: 5, apr: 5, may: 10, jun: 10, jul: 5, aug: 5, sep: 2, oct: 1, nov: 1, dec: 1}
+  rarity: high
 
 "Sooty Shearwater":
   rarity: high
 
 "Manx Shearwater":
-  rarity: medium
+  rarity: high
 
 "Great Shearwater":
   rarity: high
 
+"Storm Petrel":
+  rarity: high
+
+"Leach's Petrel":
+  rarity: high
+
 "Northern Gannet":
   local_name: Gannet
-  min_count: {jan: 1, feb: 2, mar: 10, apr: 100, may: 500, jun: 500, jul: 100, aug: 100, sep: 50, oct: 20, nov: 5, dec: 1}
+  rarity: high
 
 "Great Cormorant":
   local_name: Cormorant
@@ -503,12 +525,22 @@
   local_name: Shag
   min_count: {jan: 15, feb: 15, mar: 20, apr: 20, may: 20, jun: 20, jul: 20, aug: 20, sep: 20, oct: 30, nov: 20, dec: 20}
 
+"White Stork":
+  rarity: high
+
 "Eurasian Spoonbill":
   local_name: Spoonbill
-  rarity: high
+  rarity: medium
 
 "Eurasian Bittern":
   local_name: Bittern
+  min_count: 1
+
+"Black-crowned Night Heron":
+  local_name: Night-heron
+  rarity: high
+
+"Squacco Heron":
   rarity: high
 
 "Western Cattle-Egret":
@@ -519,14 +551,17 @@
 
 "Great Egret":
   local_name: Great White Egret
-  rarity: high
+  min_count: 1
 
 "Gray Heron":
   local_name: Grey Heron
   min_count: 10
 
-"Glossy Ibis":
+"Purple Heron":
   rarity: high
+
+"Glossy Ibis":
+  rarity: medium
 
 "Osprey":
   rarity: medium
