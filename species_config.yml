@@ -267,17 +267,17 @@
   rarity: medium
 
 "Bar-tailed Godwit":
-  min_count: {jan: 50, feb: 50, mar: 40, apr: 40, may: 25, jun: 25, jul: 25, aug: 25, sep: 100, oct: 100, nov: 50, dec: 50}
+  rarity: medium
 
 "Black-tailed Godwit":
-  min_count: {jan: 1, feb: 1, mar: 1, apr: 1, may: 1, jun: 1, jul: 1, aug: 1, sep: 2, oct: 1, nov: 1, dec: 1}
+  min_count: {jan: 1, feb: 1, mar: 1, apr: 1, may: 1, jun: 1, jul: 1, aug: 1, sep: 1, oct: 1, nov: 1, dec: 1}
 
 "Jack Snipe":
   rarity: medium
 
 "Eurasian Woodcock":
   local_name: Woodcock
-  rarity: medium
+  min_count: 1
 
 "Common Snipe":
   local_name: Snipe
@@ -287,8 +287,11 @@
   local_name: Grey Phalarope
   rarity: high
 
+"Red-necked Phalarope":
+  rarity: high
+
 "Green Sandpiper":
-  rarity: medium
+  min_count: 1
 
 "Marsh Sandpiper":
   rarity: high
@@ -301,28 +304,40 @@
   min_count: {jan: 50, feb: 50, mar: 75, apr: 100, may: 100, jun: 100, jul: 100, aug: 100, sep: 125, oct: 100, nov: 100, dec: 100}
 
 "Spotted Redshank":
-  rarity: high
+  rarity: medium
 
 "Common Greenshank":
   local_name: Greenshank
   min_count: 1
 
+"Lesser Yellowlegs":
+  rarity: high
+
 "Ruddy Turnstone":
   local_name: Turnstone
-  min_count: {jan: 20, feb: 20, mar: 25, apr: 30, may: 30, jun: 30, jul: 25, aug: 30, sep: 25, oct: 25, nov: 25, dec: 30}
+  rarity: medium
+
+"Purple Sandpiper":
+  rarity: high
 
 "Red Knot":
   local_name: Knot
-  min_count: {jan: 25, feb: 10, mar: 10, apr: 5, may: 1, jun: 1, jul: 5, aug: 5, sep: 15, oct: 25, nov: 25, dec: 25}
+  rarity: medium
 
 "Ruff":
-  rarity: medium
+  min_count: 1
 
 "Curlew Sandpiper":
   rarity: medium
 
 "Sanderling":
-  min_count: {jan: 10, feb: 10, mar: 10, apr: 1, may: 1, jun: 1, jul: 1, aug: 10, sep: 10, oct: 10, nov: 10, dec: 10}
+  rarity: medium
+
+"Temminck's Stint":
+  rarity: high
+
+"Buff-breasted Sandpiper":
+  rarity: high
 
 "Dunlin":
   min_count: {jan: 50, feb: 50, mar: 50, apr: 20, may: 15, jun: 15, jul: 20, aug: 30, sep: 50, oct: 50, nov: 50, dec: 50}
