@@ -1025,6 +1025,1317 @@
   local_name: Lapland Bunting
   rarity: high
 
+#
+# imported BB rarities
+#
+"White-headed Duck":
+ rarity: high
+
+"Whistling Swan":
+ rarity: high
+
+"Black Brant":
+ rarity: high
+
+"Grey-bellied Brant":
+ rarity: high
+
+"Red-breasted Goose":
+ rarity: high
+
+"Todd's Canada Goose":
+ rarity: high
+
+"Lesser Canada Goose":
+ rarity: high
+
+"Cackling Goose":
+ rarity: high
+
+"Ross’s Goose":
+ rarity: high
+
+"Eastern Greylag Goose":
+ rarity: high
+
+"Gambel's/American White-fronted Goose":
+ rarity: high
+
+"Wood Duck":
+ rarity: high
+
+"Steller’s Eider":
+ rarity: high
+
+"Northern Eider":
+ rarity: high
+
+"American Eider":
+ rarity: high
+
+"Harlequin Duck":
+ rarity: high
+
+"Black Scoter":
+ rarity: high
+
+"Bufflehead":
+ rarity: high
+
+"Barrow’s Goldeneye":
+ rarity: high
+
+"Hooded Merganser":
+ rarity: high
+
+"Marbled Duck":
+ rarity: high
+
+"Ferruginous Duck":
+ rarity: high
+
+"Canvasback":
+ rarity: high
+
+"Redhead":
+ rarity: high
+
+"Lesser Scaup":
+ rarity: high
+
+"Baikal Teal":
+ rarity: high
+
+"Blue-winged Teal":
+ rarity: high
+
+"Cinnamon Teal":
+ rarity: high
+
+"Falcated Duck":
+ rarity: high
+
+"American Black Duck":
+ rarity: high
+
+"American Black Duck x Mallard (hybrid)":
+ rarity: high
+
+"Lesser Flamingo":
+ rarity: high
+
+"Greater Flamingo":
+ rarity: high
+
+"Pied-billed Grebe":
+ rarity: high
+
+"Pied-billed Grebe x Little Grebe (hybrid)":
+ rarity: high
+
+"Holboell's Red-necked Grebe":
+ rarity: high
+
+"Great Bustard":
+ rarity: high
+
+"Macqueen’s Bustard":
+ rarity: high
+
+"Little Bustard":
+ rarity: high
+
+"Great Spotted Cuckoo":
+ rarity: high
+
+"Yellow-billed Cuckoo":
+ rarity: high
+
+"Black-billed Cuckoo":
+ rarity: high
+
+"Pallas’s Sandgrouse":
+ rarity: high
+
+"Mourning Dove":
+ rarity: high
+
+"Oriental Turtle Dove":
+ rarity: high
+
+"Sandhill Crane":
+ rarity: high
+
+"Demoiselle Crane":
+ rarity: high
+
+"Sora":
+ rarity: high
+
+"American Coot":
+ rarity: high
+
+"Allen’s Gallinule":
+ rarity: high
+
+"Purple Gallinule":
+ rarity: high
+
+"Purple Swamphen":
+ rarity: high
+
+"Little Crake":
+ rarity: high
+
+"Baillon’s Crake":
+ rarity: high
+
+"Pacific Golden Plover":
+ rarity: high
+
+"Killdeer":
+ rarity: high
+
+"Semipalmated Plover":
+ rarity: high
+
+"Spur-winged Lapwing":
+ rarity: high
+
+"Grey-headed Lapwing":
+ rarity: high
+
+"Sociable Lapwing":
+ rarity: high
+
+"White-tailed Lapwing":
+ rarity: high
+
+"Caspian Plover":
+ rarity: high
+
+"Tibetan Sand Plover":
+ rarity: high
+
+"Siberian Sand Plover":
+ rarity: high
+
+"Greater Sand Plover":
+ rarity: high
+
+"Kentish Plover":
+ rarity: high
+
+"Upland Sandpiper":
+ rarity: high
+
+"Little Curlew":
+ rarity: high
+
+"Hudsonian Whimbrel":
+ rarity: high
+
+"Hudsonian Godwit":
+ rarity: high
+
+"Long-billed Dowitcher":
+ rarity: high
+
+"Short-billed Dowitcher":
+ rarity: high
+
+"Great Snipe":
+ rarity: high
+
+"Wilson’s Snipe":
+ rarity: high
+
+"Terek Sandpiper":
+ rarity: high
+
+"Spotted Sandpiper":
+ rarity: high
+
+"Wilson’s Phalarope":
+ rarity: high
+
+"Solitary Sandpiper":
+ rarity: high
+
+"Grey-tailed Tattler":
+ rarity: high
+
+"Greater Yellowlegs":
+ rarity: high
+
+"Great Knot":
+ rarity: high
+
+"Sharp-tailed Sandpiper":
+ rarity: high
+
+"Broad-billed Sandpiper":
+ rarity: high
+
+"Stilt Sandpiper":
+ rarity: high
+
+"Red-necked Stint":
+ rarity: high
+
+"Long-toed Stint":
+ rarity: high
+
+"Hudsonian Dunlin":
+ rarity: high
+
+"Semipalmated Sandpiper":
+ rarity: high
+
+"Western Sandpiper":
+ rarity: high
+
+"Least Sandpiper":
+ rarity: high
+
+"Cream-coloured Courser":
+ rarity: high
+
+"Oriental Pratincl.ole":
+ rarity: high
+
+"Black-winged Pratincl.ole":
+ rarity: high
+
+"Collared Pratincl.ole":
+ rarity: high
+
+"American Long-tailed Skua":
+ rarity: high
+
+"South Polar Skua":
+ rarity: high
+
+"Tufted Puffin":
+ rarity: high
+
+"Ancient Murrelet":
+ rarity: high
+
+"Long-billed Murrelet":
+ rarity: high
+
+"Mandt's Black Guillemot":
+ rarity: high
+
+"Polar Little Auk":
+ rarity: high
+
+"Brünnich’s Guillemot":
+ rarity: high
+
+"Blue-billed White Tern":
+ rarity: high
+
+"Aleutian Tern":
+ rarity: high
+
+"Sooty Tern":
+ rarity: high
+
+"Least Tern":
+ rarity: high
+
+"Caspian Tern":
+ rarity: high
+
+"Gull-billed Tern":
+ rarity: high
+
+"Whiskered Tern":
+ rarity: high
+
+"White-winged Tern":
+ rarity: high
+
+"American Black Tern":
+ rarity: high
+
+"Cabot's Tern":
+ rarity: high
+
+"Elegant Tern":
+ rarity: high
+
+"Royal Tern":
+ rarity: high
+
+"West African Crested Tern":
+ rarity: high
+
+"Lesser Crested Tern":
+ rarity: high
+
+"Forster’s Tern":
+ rarity: high
+
+"Ivory Gull":
+ rarity: high
+
+"Slender-billed Gull":
+ rarity: high
+
+"Laughing Gull":
+ rarity: high
+
+"Franklin’s Gull":
+ rarity: high
+
+"Pallas's Gull":
+ rarity: high
+
+"Audouin’s Gull":
+ rarity: high
+
+"Kamchatka Gull":
+ rarity: high
+
+"Kelp Gull":
+ rarity: high
+
+"American Herring Gull":
+ rarity: high
+
+"Azorean Yellow-legged Gull":
+ rarity: high
+
+"Baltic Gull":
+ rarity: high
+
+"Siberian Gull":
+ rarity: high
+
+"Steppe Gull":
+ rarity: high
+
+"Glaucous-winged Gull":
+ rarity: high
+
+"Slaty-backed Gull":
+ rarity: high
+
+"Thayer's Gull":
+ rarity: high
+
+"Red-billed Tropicbird":
+ rarity: high
+
+"Pacific Diver":
+ rarity: high
+
+"Atlantic Yellow-nosed Albatross":
+ rarity: high
+
+"Black-browed Albatross":
+ rarity: high
+
+"Wilson’s Storm Petrel":
+ rarity: high
+
+"White-faced Storm Petrel":
+ rarity: high
+
+"Band-rumped Storm Petrel":
+ rarity: high
+
+"Swinhoe’s Storm Petrel":
+ rarity: high
+
+"White-chinned Petrel":
+ rarity: high
+
+"Scopoli’s Shearwater":
+ rarity: high
+
+"Cory’s Shearwater":
+ rarity: high
+
+"Yelkouan Shearwater":
+ rarity: high
+
+"Barolo Shearwater":
+ rarity: high
+
+"Soft-plumaged Petrel":
+ rarity: high
+
+"Black-capped Petrel":
+ rarity: high
+
+"Zino's Petrel":
+ rarity: high
+
+"Desertas Petrel":
+ rarity: high
+
+"Trindade Petrel":
+ rarity: high
+
+"Black Stork":
+ rarity: high
+
+"Ascension Frigatebird":
+ rarity: high
+
+"Magnificent Frigatebird":
+ rarity: high
+
+"Red-footed Booby":
+ rarity: high
+
+"Brown Booby":
+ rarity: high
+
+"Masked Booby":
+ rarity: high
+
+"Mediterranean Shag":
+ rarity: high
+
+"Double-crested Cormorant":
+ rarity: high
+
+"Moroccan Cormorant":
+ rarity: high
+
+"Great White Pelican":
+ rarity: high
+
+"Dalmatian Pelican":
+ rarity: high
+
+"Least Bittern":
+ rarity: high
+
+"American Bittern":
+ rarity: high
+
+"Little Bittern":
+ rarity: high
+
+"Snowy Egret":
+ rarity: high
+
+"North American Black-crowned Night Heron":
+ rarity: high
+
+"Green Heron":
+ rarity: high
+
+"Chinese Pond Heron":
+ rarity: high
+
+"Eastern Great Egret":
+ rarity: high
+
+"American Great Egret":
+ rarity: high
+
+"Great Blue Heron":
+ rarity: high
+
+"Common Nighthawk":
+ rarity: high
+
+"Red-necked Nightjar":
+ rarity: high
+
+"Egyptian Nightjar":
+ rarity: high
+
+"White-throated Needletail":
+ rarity: high
+
+"Chimney Swift":
+ rarity: high
+
+"Alpine Swift":
+ rarity: high
+
+"Pacific Swift":
+ rarity: high
+
+"White-rumped Swift":
+ rarity: high
+
+"Little Swift":
+ rarity: high
+
+"Eastern Common Swift":
+ rarity: high
+
+"Dark-breasted Barn Owl":
+ rarity: high
+
+"Tengmalm’s Owl":
+ rarity: high
+
+"Northern Hawk-Owl":
+ rarity: high
+
+"Eurasian Scops Owl":
+ rarity: high
+
+"Snowy Owl":
+ rarity: high
+
+"Black-winged Kite":
+ rarity: high
+
+"Bearded Vulture":
+ rarity: high
+
+"Egyptian Vulture":
+ rarity: high
+
+"Short-toed Snake Eagle":
+ rarity: high
+
+"Greater Spotted Eagle":
+ rarity: high
+
+"Booted Eagle":
+ rarity: high
+
+"Pallid Harrier":
+ rarity: high
+
+"Pallid x Hen Harrier (hybrid)":
+ rarity: high
+
+"Northern Harrier":
+ rarity: high
+
+"Black-eared Kite":
+ rarity: high
+
+"Bald Eagle":
+ rarity: high
+
+"Rough-legged Hawk":
+ rarity: high
+
+"Steppe Buzzard":
+ rarity: high
+
+"Long-legged Buzzard":
+ rarity: high
+
+"European Roller":
+ rarity: high
+
+"Blue-cheeked Bee-eater":
+ rarity: high
+
+"Belted Kingfisher":
+ rarity: high
+
+"Yellow-bellied Sapsucker":
+ rarity: high
+
+"Northern Lesser Spotted Woodpecker":
+ rarity: high
+
+"Lesser Kestrel":
+ rarity: high
+
+"American Kestrel":
+ rarity: high
+
+"Amur Falcon":
+ rarity: high
+
+"Steppe Merlin":
+ rarity: high
+
+"Taiga Merlin":
+ rarity: high
+
+"Eleonora’s Falcon":
+ rarity: high
+
+"Tundra Peregrine":
+ rarity: high
+
+"Russian Peregrine":
+ rarity: high
+
+"Gyr Falcon":
+ rarity: high
+
+"Saker Falcon":
+ rarity: high
+
+"Great Crested Flycatcher":
+ rarity: high
+
+"Eastern Kingbird":
+ rarity: high
+
+"Eastern Phoebe":
+ rarity: high
+
+"Acadian Flycatcher":
+ rarity: high
+
+"Alder Flycatcher":
+ rarity: high
+
+"Yellow-bellied Flycatcher":
+ rarity: high
+
+"Philadelphia Vireo":
+ rarity: high
+
+"Red-eyed Vireo":
+ rarity: high
+
+"Yellow-throated Vireo":
+ rarity: high
+
+"Indian Golden Oriole":
+ rarity: high
+
+"Homeyeri Great Grey Shrike":
+ rarity: high
+
+"Steppe Great Grey Shrike":
+ rarity: high
+
+"Masked Shrike":
+ rarity: high
+
+"Lesser Grey Shrike":
+ rarity: high
+
+"Balearic Woodchat Shrike":
+ rarity: high
+
+"Eastern Woodchat Shrike":
+ rarity: high
+
+ "Daurian Shrike":
+ rarity: high
+
+"Turkestan Shrike":
+ rarity: high
+
+"Long-tailed Shrike":
+ rarity: high
+
+"Brown Shrike":
+ rarity: high
+
+"Northern Nutcracker":
+ rarity: high
+
+"Russian Jackdaw":
+ rarity: high
+
+"Irish Coal Tit":
+ rarity: high
+
+"Northern Willow Tit":
+ rarity: high
+
+"White-winged Lark":
+ rarity: high
+
+"Crested Lark":
+ rarity: high
+
+"Greater Short-toed Lark":
+ rarity: high
+
+"Bimaculated Lark":
+ rarity: high
+
+"Black Lark":
+ rarity: high
+
+"Calandra Lark":
+ rarity: high
+
+"Zitting Cisticola":
+ rarity: high
+
+"Melodious Warbler":
+ rarity: high
+
+"Olive-tree Warbler":
+ rarity: high
+
+"Thick-billed Warbler":
+ rarity: high
+
+"Booted Warbler":
+ rarity: high
+
+"Sykes’s Warbler":
+ rarity: high
+
+"Eastern Olivaceous Warbler":
+ rarity: high
+
+"Western Olivaceous Warbler":
+ rarity: high
+
+"Aquatic Warbler":
+ rarity: high
+
+"Paddyfield Warbler":
+ rarity: high
+
+"Caspian Reed Warbler":
+ rarity: high
+
+"Great Reed Warbler":
+ rarity: high
+
+"Pallas’s Grasshopper Warbler":
+ rarity: high
+
+"Lanceolated Warbler":
+ rarity: high
+
+"River Warbler":
+ rarity: high
+
+"Savi’s Warbler":
+ rarity: high
+
+"Eastern Grasshopper Warbler":
+ rarity: high
+
+"Tree Swallow":
+ rarity: high
+
+"Purple Martin":
+ rarity: high
+
+"Eurasian Crag Martin":
+ rarity: high
+
+"North American Barn Swallow":
+ rarity: high
+
+"Siberian House Martin":
+ rarity: high
+
+"Eastern Red-rumped Swallow":
+ rarity: high
+
+"American Cliff Swallow":
+ rarity: high
+
+"Northern Long-tailed Tit":
+ rarity: high
+
+"Central European Long-tailed Tit":
+ rarity: high
+
+"Western Bonelli’s Warbler":
+ rarity: high
+
+"Eastern Bonelli’s Warbler":
+ rarity: high
+
+"Hume’s Leaf Warbler":
+ rarity: high
+
+"Pallas’s Leaf Warbler":
+ rarity: high
+
+"Sulphur-bellied Warbler":
+ rarity: high
+
+"Siberian Willow Warbler":
+ rarity: high
+
+"Mountain Chiffchaff":
+ rarity: high
+
+"Iberian Chiffchaff":
+ rarity: high
+
+"Eastern Crowned Warbler":
+ rarity: high
+
+"Green Warbler":
+ rarity: high
+
+"Two-barred Warbler":
+ rarity: high
+
+"Pale-legged Leaf Warbler":
+ rarity: high
+
+"Sakhalin Leaf Warbler":
+ rarity: high
+
+"Arctic Warbler":
+ rarity: high
+
+"Central Asian Lesser Whitethroat":
+ rarity: high
+
+"Desert Lesser Whitethroat":
+ rarity: high
+
+"Western Orphean Warbler":
+ rarity: high
+
+"Eastern Orphean Warbler":
+ rarity: high
+
+"Asian Desert Warbler":
+ rarity: high
+
+"Spectacled Warbler":
+ rarity: high
+
+"Marmora’s Warbler":
+ rarity: high
+
+"Rüppell’s Warbler":
+ rarity: high
+
+"Sardinian Warbler":
+ rarity: high
+
+"Moltoni’s Warbler":
+ rarity: high
+
+"Western Subalpine Warbler":
+ rarity: high
+
+"Eastern Subalpine Warbler":
+ rarity: high
+
+"Cedar Waxwing":
+ rarity: high
+
+"Ruby-crowned Kinglet":
+ rarity: high
+
+"Wallcreeper":
+ rarity: high
+
+"Red-breasted Nuthatch":
+ rarity: high
+
+"Northern Treecreeper":
+ rarity: high
+
+"Short-toed Treecreeper":
+ rarity: high
+
+"Grey Catbird":
+ rarity: high
+
+"Brown Thrasher":
+ rarity: high
+
+"Northern Mockingbird":
+ rarity: high
+
+"Daurian Starling":
+ rarity: high
+
+"Black-bellied Dipper":
+ rarity: high
+
+"Southern European Dipper":
+ rarity: high
+
+"White’s Thrush":
+ rarity: high
+
+"Varied Thrush":
+ rarity: high
+
+"Wood Thrush":
+ rarity: high
+
+"Swainson’s Thrush":
+ rarity: high
+
+"Veery":
+ rarity: high
+
+"Grey-cheeked Thrush":
+ rarity: high
+
+"Hermit Thrush":
+ rarity: high
+
+"Siberian Thrush":
+ rarity: high
+
+"Alpine Ring Ouzel":
+ rarity: high
+
+"Red-throated Thrush":
+ rarity: high
+
+"Red-throated Thrush x Black-throated Thrush (hybrid)":
+ rarity: high
+
+"Naumann’s Thrush":
+ rarity: high
+
+"Dusky Thrush":
+ rarity: high
+
+"Naumann’s Thrush x Dusky Thrush (hybrid)":
+ rarity: high
+
+"Eyebrowed Thrush":
+ rarity: high
+
+"American Robin":
+ rarity: high
+
+"Rufous-tailed Scrub Robin":
+ rarity: high
+
+"Asian Brown Flycatcher":
+ rarity: high
+
+"Mediterranean Flycatcher":
+ rarity: high
+
+"White-throated Robin":
+ rarity: high
+
+"Thrush Nightingale":
+ rarity: high
+
+"Caucasian Nightingale":
+ rarity: high
+
+"Eastern Nightingale":
+ rarity: high
+
+"Gredos Bluethroat":
+ rarity: high
+
+"Siberian Rubythroat":
+ rarity: high
+
+"Siberian Blue Robin":
+ rarity: high
+
+"Rufous-tailed Robin":
+ rarity: high
+
+"Mugimaki Flycatcher":
+ rarity: high
+
+"Taiga Flycatcher":
+ rarity: high
+
+"Collared Flycatcher":
+ rarity: high
+
+"Iberian Pied Flycatcher":
+ rarity: high
+
+"Siberian Pied Flycatcher":
+ rarity: high
+
+"Red-flanked Bluetail":
+ rarity: high
+
+"Moussier’s Redstart":
+ rarity: high
+
+"Ehrenberg's Redstart":
+ rarity: high
+
+"Common Rock Thrush":
+ rarity: high
+
+"Blue Rock Thrush":
+ rarity: high
+
+"Siberian Stonechat":
+ rarity: high
+
+"Amur Siberian Stonechat":
+ rarity: high
+
+"Caspian Siberian Stonechat (up)":
+ rarity: high
+
+"Desert Wheatear":
+ rarity: high
+
+"Western Black-eared Wheatear":
+ rarity: high
+
+"Pied Wheatear":
+ rarity: high
+
+"Eastern Black-eared Wheatear":
+ rarity: high
+
+"Isabelline Wheatear":
+ rarity: high
+
+"White-crowned Wheatear":
+ rarity: high
+
+"Alpine Accentor":
+ rarity: high
+
+"Siberian Accentor":
+ rarity: high
+
+"Rock Sparrow":
+ rarity: high
+
+"Spanish Sparrow":
+ rarity: high
+
+"Italian Sparrow":
+ rarity: high
+
+"Yellow-headed Wagtail":
+ rarity: high
+
+"Sykes's Wagtail":
+ rarity: high
+
+"Iberian Wagtail":
+ rarity: high
+
+"Ashy-headed Wagtail":
+ rarity: high
+
+"White-headed Wagtail":
+ rarity: high
+
+"Black-headed Wagtail":
+ rarity: high
+
+"Citrine Wagtail":
+ rarity: high
+
+"Eastern Yellow Wagtail":
+ rarity: high
+
+"Masked Wagtail":
+ rarity: high
+
+"East Siberian Wagtail":
+ rarity: high
+
+"Amur Wagtail":
+ rarity: high
+
+"Blyth’s Pipit":
+ rarity: high
+
+"Tawny Pipit":
+ rarity: high
+
+"Paddyfield Pipit":
+ rarity: high
+
+"Pechora Pipit":
+ rarity: high
+
+"Olive-backed Pipit":
+ rarity: high
+
+"Red-throated Pipit":
+ rarity: high
+
+"American Pipit":
+ rarity: high
+
+"Evening Grosbeak":
+ rarity: high
+
+"Pine Grosbeak":
+ rarity: high
+
+"Trumpeter Finch":
+ rarity: high
+
+"Coues's Redpoll":
+ rarity: high
+
+"Hornemann’s Redpoll":
+ rarity: high
+
+"Two-barred Crossbill":
+ rarity: high
+
+"Parrot Crossbill":
+ rarity: high
+
+"Citril Finch":
+ rarity: high
+
+"Siberian Snow Bunting":
+ rarity: high
+
+"Pallas’s Reed Bunting":
+ rarity: high
+
+"Yellow-browed Bunting":
+ rarity: high
+
+"Chestnut Bunting":
+ rarity: high
+
+"Yellow-breasted Bunting":
+ rarity: high
+
+"Rustic Bunting":
+ rarity: high
+
+"Black-faced Bunting":
+ rarity: high
+
+ "Black-headed Bunting":
+ rarity: high
+
+"Red-headed Bunting":
+ rarity: high
+
+"Chestnut-eared Bunting":
+ rarity: high
+
+"Rock Bunting":
+ rarity: high
+
+"Cretzschmar’s Bunting":
+ rarity: high
+
+"Pine Bunting":
+ rarity: high
+
+"Pine Bunting x Yellowhammer (hybrid)":
+ rarity: high
+
+"Lark Sparrow":
+ rarity: high
+
+"Dark-eyed Junco":
+ rarity: high
+
+"White-throated Sparrow":
+ rarity: high
+
+"White-crowned Sparrow":
+ rarity: high
+
+"Savannah Sparrow":
+ rarity: high
+
+"Song Sparrow":
+ rarity: high
+
+"Eastern Towhee":
+ rarity: high
+
+"Yellow-headed Blackbird":
+ rarity: high
+
+"Bobolink":
+ rarity: high
+
+"Baltimore Oriole":
+ rarity: high
+
+"Red-winged Blackbird":
+ rarity: high
+
+"Brown-headed Cowbird":
+ rarity: high
+
+"Ovenbird":
+ rarity: high
+
+"Northern Waterthrush":
+ rarity: high
+
+"Black-and-white Warbler":
+ rarity: high
+
+"Golden-winged Warbler":
+ rarity: high
+
+"Tennessee Warbler":
+ rarity: high
+
+"Common Yellowthroat":
+ rarity: high
+
+"American Redstart":
+ rarity: high
+
+"Hooded Warbler":
+ rarity: high
+
+"Northern Parula":
+ rarity: high
+
+"Magnolia Warbler":
+ rarity: high
+
+"Blackburnian Warbler":
+ rarity: high
+
+"Blackpoll Warbler":
+ rarity: high
+
+"Bay-breasted Warbler":
+ rarity: high
+
+"Chestnut-sided Warbler":
+ rarity: high
+
+"American Yellow Warbler":
+ rarity: high
+
+"Cape May Warbler":
+ rarity: high
+
+"Yellow-rumped Warbler":
+ rarity: high
+
+"Canada Warbler":
+ rarity: high
+
+"Wilson’s Warbler":
+ rarity: high
+
+"Rose-breasted Grosbeak":
+ rarity: high
+
+"Indigo Bunting":
+ rarity: high
+
+"Summer Tanager":
+ rarity: high
+
+"Scarlet Tanager":
+ rarity: high
+
 # --- Exclusions ---
 # Exclude all records from a user, or specific species from a user. Likely Merlin only records
 # User names must match the eBird userDisplayName exactly (case-sensitive).
